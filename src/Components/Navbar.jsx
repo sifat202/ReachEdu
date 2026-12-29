@@ -32,7 +32,7 @@ const Navbar = () => {
   const studentLinks = [
     { name: "Overview", path: "/" },
     { name: "Tracks", path: "/tracks" },
-    { name: "My Course", path: "/course" },
+    { name: "My Courses", path: "/course" },
     { name: "Explore", path: "/more-courses" },
   ];
 

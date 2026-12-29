@@ -6,6 +6,7 @@ const MoreCourses = () => {
     const [courses, setCourses] = useState([]);
     const [loading, setLoading] = useState(true);
     const [error, setError] = useState('');
+    console.log(courses)
 
     useEffect(() => {
         let isMounted = true;

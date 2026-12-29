@@ -2,7 +2,7 @@
 import React from 'react';
 import { useNavigate } from 'react-router';
 
-const CourseCard = ({ course }) => {
+const CourseCard = ({ course ,mode = 'explore'}) => {
     const navigate = useNavigate();
 
     return (
@@ -29,10 +29,10 @@ const CourseCard = ({ course }) => {
                     </span>
 
                     <button
-                        onClick={() => navigate(`/courses/${course._id}`)}
+                        onClick={mode=='owned' ? () => navigate(`/study/${course._id}`) : () => navigate(`/courses/${course._id}`)}
                         className="btn btn-primary btn-sm"
                     >
-                        View Details
+                        {mode == 'owned' ? 'Study Now' : 'View Detail'}
                     </button>
                 </div>
             </div>

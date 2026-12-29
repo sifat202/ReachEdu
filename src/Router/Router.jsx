@@ -11,6 +11,7 @@ import Upload from "../Pages/Upload";
 import Revenue from "../Pages/Revenue";
 import CourseDetails from "../Pages/CourseDetails";
 import GetCourse from "../Components/GetCourse";
+import Study from "../Pages/Study";
 // import Register from "../Authlayout/Register";
 
 const router = createBrowserRouter([
@@ -42,6 +43,10 @@ const router = createBrowserRouter([
         {
         path:'/getcourse/:id',
         element:<GetCourse></GetCourse>
+        },
+        {
+            path:'study/:courseId',
+            element:<Study></Study>
         },
         {
             path:'login',
